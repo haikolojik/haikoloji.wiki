@@ -1,0 +1,26 @@
+LF Yol göstereni: Linux Klavye düzenini değiştirmek
+
+
+Özet:
+
+Bu kısa bir yol gösterendir.
+
+_________________ _________________ _________________
+
+ 
+Giriş
+Bilgisayarda yazı yazarken genellikle klavyeye değil, ekrana bakıyorum. Yakınlarda Fransa'da yaşayan bir arkadaşımı görmeye gittim ve bana kendi bilgisayarını bir süreliğine ödünç verdi. Fransız klavye düzeni! Amerikan veya Türk klavye düzenlerine alışık olduğumdan, her tuş için yaklaşık 10 saniye harcamak zorunda kalıyordum ;-)
+Bilgisayar onun olduğu için, /etc/X11/XF86Config-4 dosyasındaki ayarları değiştirmek istemiyordum. KDE ve Gnome'da klavye düzenini değiştirmeye yarayan bazı araçlar var, ancak bunlar yüklü değildi. Peki o zaman ne yapmalıydım?  
+Çözüm
+XFree86'nın çalışma sırasında klavye düzenini değiştirmeye yarayan setxkbmap adında bir kodu vardır. Bunun için X sunucusunu yeniden başlatmanız gerekmiyor. Bu kod işlev bakımından Linux işletmen uçbirimindeki (konsol) loadkeys koduyla benzerlik göstermektedir.
+
+Terminalimde aşağıdaki kodu çalıştırdım ve:
+
++setxkbmap -layout tr+
+
+Türkçe klavye düzenine geçmiş oldum. Bilgisayarı arkadaşıma geri
+vermeden önce de:
+
++setxkbmap -layout fr+
+
+kodu tekrar çalıştırdım, ki klavye eski düzenine dönsün.
